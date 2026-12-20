@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174A7E">
+  <meta name="description" content="Aranya Apartment Accounting and Maintenance Management">
+  <title>Aranya Accounts</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: #f2f5fa;
+      color: #1e293b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      background: white;
+      padding: 35px 28px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .logo {
+      width: 76px;
+      height: 76px;
+      background: #174A7E;
+      color: white;
+      border-radius: 20px;
+      display: grid;
+      place-items: center;
+      font-size: 38px;
+      margin: 0 auto 18px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+    }
+
+    .subtitle {
+      color: #64748b;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .dashboard-link {
+      display: block;
+      text-decoration: none;
+      text-align: left;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 14px;
+      background: #f1f5f9;
+      color: #1e293b;
+      border: 1px solid #e2e8f0;
+      transition: 0.2s;
+    }
+
+    .dashboard-link:hover {
+      background: #e5eef9;
+      border-color: #174A7E;
+      transform: translateY(-2px);
+    }
+
+    .dashboard-link strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 7px;
+      color: #174A7E;
+    }
+
+    .dashboard-link span {
+      font-size: 13px;
+      color: #64748b;
+    }
+
+    .footer {
+      margin-top: 28px;
+      color: #94a3b8;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+
+    <div class="logo">A</div>
+
+    <h1>Aranya Accounts</h1>
+
+    <p class="subtitle">
+      Apartment Accounting &amp; Maintenance Management
+    </p>
+
+    <a
+      class="dashboard-link"
+      href="https://script.google.com/macros/s/AKfycbxrUx_49XUvnIG5KYyf33znxotmAVA-JoRqmuUYxG_Y7QTlfulC4X_XNZNUAwWHQ09FFQ/exec"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <strong>Admin Dashboard →</strong>
+      <span>Manage collections, expenses, bills and monthly accounts.</span>
+    </a>
+
+    <a
+      class="dashboard-link"
+      href="https://script.google.com/macros/s/AKfycbwGTNbmPhFwIja0ginm8qqqFq31FPpyuSYGviNoScTUmanDjkuodLX1MwhQiaVWKiKojaQ/exec"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <strong>Residents Dashboard →</strong>
+      <span>View apartment accounts, expenses and uploaded bills.</span>
+    </a>
+
+    <div class="footer">
+      Aranya Apartment · Accounting Management
+    </div>
+
+  </main>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .catch(error => console.error("Service worker registration failed:", error));
+      });
+    }
+  </script>
+
+</body>
+</html>
